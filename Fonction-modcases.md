@@ -24,7 +24,7 @@ exemple :
 
 Ces clés ont toutes la même valeur associé par défaut :
 > `[1,3,5,7]`
-Cette liste est décrite plus en détail dans la page qui lui est associé : [Explication des valeurs]()
+Cette liste est décrite plus en détail dans la page qui lui est associé : [Explication des valeurs](https://github.com/IAmFrench/Demineur/wiki/Explication-des-valeurs)
 
 
 ####Exemples
