@@ -1,7 +1,7 @@
-#Document réalisé par :
-###    Alexandre Parès
-###    Raphaël Guerin
-###    Alexandre Quintais
+#Démineur @ python est une réalisation des élèves suivants :
+* [Alexandre Parès](https://www.google.com/+AlexandreParès)
+* Raphaël Guerin
+* Alexandre Quintais
     
 #Dernières version disponible sur le repo Github:
 <https://github.com/IAmFrench/Demineur>
