@@ -1,1 +1,35 @@
 #modcases
+[lien dernière version du fichier](https://github.com/IAmFrench/Demineur/blob/master/modcases.py)
+##Description
+Ce module permet de remplir la grille `grille` des différentes cases.    
+De plus ce module contient la fonction gr() qui sera expliqué à la suite de ce document
+
+##Variables
+> ce module ne contient pas de variables
+
+##Fonctions
+### `cases(xgrille,ygrille)`
+####Description
+Cette fonction permet de remplir la grille, elle prend comme arguments [`xgrille`](https://github.com/IAmFrench/Demineur/wiki/Fonction-modgrille#variables) et [`ygrille`](https://github.com/IAmFrench/Demineur/wiki/Fonction-modgrille#variables).
+
+Après son exécution, la fonction aura créer [`xgrille`](https://github.com/IAmFrench/Demineur/wiki/Fonction-modgrille#variables)x[`ygrille`](https://github.com/IAmFrench/Demineur/wiki/Fonction-modgrille#variables) cases.
+
+Ces cases sont stockés dans le dictionnaire sous forme de clé ayant comme encodage : 
+`"'xgrille'x'ygrille'"`
+
+exemple :  
+> pour `xgrille = 1` et `ygrille = 2`
+
+> `'1x2'`
+
+Ces clés ont toutes la même valeur associé par défaut :
+> `[1,3,5,7]`
+Cette liste est décrite plus en détail dans la page qui lui est associé : [Explication des valeurs]()
+
+
+####Exemples
+#####Initialisation
+`cases(1,2)`
+#####résultat
+`grille{ '1x1' = [1,3,5,7];`    
+`        '1x2' = [1,3,5,7];}`
