@@ -6,6 +6,6 @@
 * [modgraph]()
 * [core]()
 
-Historique :
-* [modification du code]()
+#Historique :
+* [modification du code](https://github.com/IAmFrench/Demineur/commits/master)
 * [modification du wiki](https://github.com/IAmFrench/Demineur/wiki/_history)
