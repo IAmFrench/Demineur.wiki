@@ -17,14 +17,22 @@ Après son exécution, la fonction aura créer [`xgrille`](https://github.com/IA
 Ces cases sont stockés dans le dictionnaire sous forme de clé ayant comme encodage : 
 `"'xgrille'x'ygrille'"`
 
-exemple :  
+#####exemple :  
 > pour `xgrille = 1` et `ygrille = 2`
 
-> `'1x2'`
+> `'1x2'`    
+
+#####remarque :
+xgrille et ygrille sont des entiers or la clé est une chaîne de caractère.   
+Le code utilisé pour convertir un entier en chaîne de caractère est `str()` tel que ci-dessous :    
+> `str(x)+'x'+str(y)`    
+
 
 Ces clés ont toutes la même valeur associé par défaut :
 > `[1,3,5,7]`
-Cette liste est décrite plus en détail dans la page qui lui est associé : [Explication des valeurs](https://github.com/IAmFrench/Demineur/wiki/Explication-des-valeurs)
+
+Cette liste est décrite plus en détail dans la page qui lui est associé :    
+[Explication des valeurs](https://github.com/IAmFrench/Demineur/wiki/Explication-des-valeurs)
 
 
 ####Exemples
