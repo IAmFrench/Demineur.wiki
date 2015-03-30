@@ -5,3 +5,7 @@
 * [modbombe](https://github.com/IAmFrench/Demineur/wiki/Fonction-Modbombe)
 * [modgraph]()
 * [core]()
+
+Historique :
+* [modification du code]()
+* [modification du wiki](https://github.com/IAmFrench/Demineur/wiki/_history)
