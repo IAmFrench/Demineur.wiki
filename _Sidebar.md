@@ -1,5 +1,5 @@
 Liste des fonctions
-* modbombe
-* modgrille
-* modcase
-* modgraph
+* [modbombe](https://github.com/IAmFrench/Demineur/wiki/Fonction-Modbombe)
+* [modgrille]()
+* [modcase]()
+* [modgraph]()
