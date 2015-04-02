@@ -41,3 +41,6 @@ Toutefois les propriétés ont été adapté pour cette fonction :
 > `statut`
 
 [A finir]
+
+
+> ([Qui m'as édité ?](https://github.com/IAmFrench/Demineur/wiki/Fonction-gr(xygrille,prop,statut)/_history))
