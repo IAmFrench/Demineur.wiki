@@ -29,15 +29,20 @@ Le code utilisé pour convertir un entier en chaîne de caractère est `str()` t
 
 
 Ces clés ont toutes la même valeur associé par défaut :
-> `[1,3,5,7]`
+> `[1,3,5,7,0]`
 
 Cette liste est décrite plus en détail dans la page qui lui est associé :    
 [Explication des valeurs](https://github.com/IAmFrench/Demineur/wiki/Explication-des-valeurs)
 
 
 ####Exemples
-#####Initialisation
-`cases(1,2)`
-#####résultat
-`grille{ '1x1' = [1,3,5,7];`    
-`        '1x2' = [1,3,5,7];}`
+#####Initialisation :
+> `cases(1,2)`
+
+#####résultat :
+> `grille{ '1x1' = [1,3,5,7,0];`    
+> `        '1x2' = [1,3,5,7,0];}`
+
+##Références
+> * [Dictionnaire - OpenClassrooms](http://openclassrooms.com/courses/apprenez-a-programmer-en-python/les-dictionnaires-2)
+
