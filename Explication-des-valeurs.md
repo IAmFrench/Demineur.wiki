@@ -57,3 +57,6 @@ Ce chiffre représente le nombre de bombes autours de la case donné
 ([en savoir plus sur le fonctionnement de la répartition des bombes?]())    
 
 [A FINIR]
+
+
+>([Qui m'a édité ?](https://github.com/IAmFrench/Demineur/wiki/Explication-des-valeurs/_history))
