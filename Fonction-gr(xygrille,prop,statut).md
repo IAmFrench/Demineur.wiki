@@ -20,7 +20,7 @@ ou encore :
 
 `prop` renvoi à la propriété à modifier ([suivez ce lien pour voir la liste des propriétés](https://github.com/IAmFrench/Demineur/wiki/Explication-des-valeurs))
 
-Toutefois les propriétés ont été adapté pour cette fonction :
+Toutefois les propriétés ont été adapté pour cette fonction :   
 -bombe
 
 
