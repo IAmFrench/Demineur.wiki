@@ -45,4 +45,22 @@ Cette liste est décrite plus en détail dans la page qui lui est associé :
 
 ##Références
 > * [Dictionnaire - OpenClassrooms](http://openclassrooms.com/courses/apprenez-a-programmer-en-python/les-dictionnaires-2)
-
+```
+"""
+>>
+    Rappels
+>>
+"""
+"""
+Rappel (o=oui/n=non):
+    obombe=0
+    nbombe=1
+    odrapeau=2
+    ndrapeau=3
+    ointerro=4
+    ninterro=5
+    ovisible=6
+    nvisible=7
+    chiffre=un entier entre -1 et 7 (nb de bombe-1) ou -2 si il y a une bombe.
+"""
+```
