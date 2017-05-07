@@ -1,5 +1,5 @@
 #Démineur @ python est une réalisation des élèves suivants :
-* [Alexandre Parès](https://www.google.com/+AlexandreParès)
+* [Alexandre Parès](https://github.com/IAmFrench)
 * Raphaël Guerin
 * Alexandre Quintais
     
